@@ -1,18 +1,16 @@
 body{
-  background-color: rgb(250, 209, 158);
+  background-color: rgb(155, 190, 156);
 }
 
 h1{
-  color: rgb(56, 55, 54);
-  font-family: sans-serif;
+  color: rgb(44, 240, 27);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 button {
-  background-color: rgb(102, 126, 102);
+  background-color: rgb(36, 248, 17);
   border-radius: 10px;
-  
-  
-  
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 .addbtn{
@@ -25,11 +23,11 @@ button {
 
 }
 p{
-  color: black;
+  color: rgb(15, 0, 0);
 }
 
 .head{
-  background-color: rgb(127, 255, 244);
+  background-color: rgb(1, 14, 1);
   padding: 10px;
   justify-content: center;
   flex-direction: row;
@@ -45,4 +43,6 @@ img{
   display: flex;
   justify-content: space-around;
   flex-direction: column;
+  color: rgb(0, 4, 7);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
